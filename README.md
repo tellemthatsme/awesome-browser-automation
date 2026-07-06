@@ -62,6 +62,11 @@ Browser automation enables programmatic control of web browsers for testing, scr
 
 ## AI-Powered Automation
 
+- **[agent-qa](https://github.com/vostride/agent-qa)** ⭐ 152 - Self-improving QA agent for natural-language web and mobile tests
+  - Run memory and UI-change adaptation
+  - Regression detection for web and mobile workflows
+  - **Best for:** AI-driven QA automation
+
 ### Intelligent Automation
 
 - **[Stagehand MCP](https://github.com/browserbase/stagehand)** ⭐ 2k+ - AI-powered browser automation
