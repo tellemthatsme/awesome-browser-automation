@@ -89,6 +89,7 @@ Browser automation enables programmatic control of web browsers for testing, scr
   - MCP integration with Claude Code, Codex, Cursor
   - Free desktop app, paid cloud
   - **Best for:** Healthcare workflows, AI agent browser tasks
+  <!-- Added 2026-12-31 -->
 
 ### Computer Use / Vision
 
