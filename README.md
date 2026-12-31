@@ -82,6 +82,14 @@ Browser automation enables programmatic control of web browsers for testing, scr
   - Research-focused
   - **Best for:** AI training, benchmarking
 
+- **[Oya Browser](https://oyabrowser.com/)** ⭐ - Real Chrome for AI agents
+  - Persistent logins and browser identity
+  - Record-and-replay playbooks (save as Playwright)
+  - HIPAA compliance with BAA support
+  - MCP integration with Claude Code, Codex, Cursor
+  - Free desktop app, paid cloud
+  - **Best for:** Healthcare workflows, AI agent browser tasks
+
 ### Computer Use / Vision
 
 - **[Gemini 2.5 Computer Use](https://deepmind.google/technologies/gemini/)** - Google's browser control AI
